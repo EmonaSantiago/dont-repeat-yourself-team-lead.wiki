@@ -1,10 +1,3 @@
-# Teamlead rol 
+# Teamlead rol Visual Thinking
 
-## Begeleiding
-### Probleem
-De living style-guide moest al vrijdag(18-11) af zijn maar nu(21-11) nog steeds niet af. 
-### Oplossing
-Ik heb een stand-up gehouden waar ik de groep gezamenlijk heb aangesproken. 
-
-Gedachtes punten als Teamlead:
-- 
+<img width="638" alt="Schermafbeelding 2023-01-08 om 13 16 50" src="https://user-images.githubusercontent.com/90447045/211195576-60ef2bcd-effa-4112-8b8a-532978c02e72.png">
